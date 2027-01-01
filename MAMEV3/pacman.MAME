@@ -1,7 +1,7 @@
 ##################
 #
 # MAME configration for pacman
-# DOFLinx force feedback configuration file v20
+# DOFLinx force feedback configuration file v21
 #
 ##################
 
@@ -9,7 +9,7 @@
 BUTTON_COLOUR_CHANGE=BUT_EX,Blue,BUT_P1,Magenta,BUT_P2,Cyan
 COLOUR_PALETTE=Yellow,Red,Cyan,Magenta,Orange,Blue
 FF_DOF=E63,-1
-FC=35768B74735C6D756693A6566F9091958B8E8D5D8B8A5A63749D72818D8DA09E9EA795949A9581717AA5968F5E937E75745D5C7F7B7975848355A065648F8E5E75
+FC=25667B64634C5D77764860936F8A5D7E8E92797C7B4B79784851628B606F7B7F7E4E79784B8A605561757444706F508A76666F9A8B845388645B5A43427466917385715C5B7776465D
 BUTTON_COLOUR_CHANGE=BUT_J1,Yellow
 BUTTONS_LIT_ADDED=BUT_J1
 MAX_SCORE_CHANGE=10000
@@ -24,62 +24,62 @@ player1|ON|FF_DOF E63,0
 player2|ON|FF_DOF E63,0
 
 [SCORE]
-FE=0D344937361C244544164C515D404914605D523B40394717243C585B4B4E1A22694462552F46435054555B3C3E303C5E6B1B43652A294443142A
-FC=2B6C817372547F7E4F67957892937877568382539F93548F6779784B958077A57B6F6D80767E6C866A79784A75668C6B9865807F5067
-FC=25667B585F78774A576F805E4F7F7E8F8D717B6D8D677675485F626E855958507B757795756A6988626452884D507F7E4E6E989A838B838C5C575671705068
-FD=2162796465506381825462A58F788587794D766E79807E919684977797A0705A937171708F8C5D838B7AA36A6B887A4D68
-FE=0B364B4A491C2D302F184443153558165F5F673567665D3C3135245D3950334F4E1E46273C63663F53402B2A1329614938415451653D6639363B5025244E4D1E38
-FD=4889A09091798594BAA487ABBA99AACBC29F9A94AEB6A7B2C893A19EC2ABBE97A29683A2B98F8C8DA9AA7EAEAF81
-FD=5FA0B7B8B98EA1A7A7A893C0C196ADAE8AAFD7D2A5B9B9919DACB8B6AEC5D7B6B78CB0D6BDBE91C8B0BCBDAFC3C48ACDC3A8CEB59ACFAEDFE2C1B9C4C58AD4B2D9A0A1BDBE92C1C295
-FE=01405547462833316165443F5B4D4C1C364A723232434B7040383769614B5961604C3F45503F6D4E37361F684A492A57562733335150224E4D1F
-FE=0C354A38371D494818243B37343F5C2A562C383C46474618362E2E605654404E1E6348471A6533532E2F3E423A2B3A69575839643E4645165E60214E23314B4A1C474619
-FD=03445B46473245414D4C4D387F7B7974723B76805F603472807D55857E59837A70513D7B6C5A7955448774517E874A5B695E5F334A4B36
-FD=05465D3C4541407E438667538757687C5D5E32574F6436455F5B84697B6B425A47796E4A6362665E72605B6A60493A5C7B694A474864653944
-FC=0A4B605F5E314245442D463537416B4B4B4A335E5D304A786538714C42346C845C7E6E3134733B4A2C772A4A745F435173534975486B5359582A34
-FD=1051685859414B57468E6B6C8D62558B86696A3E3F7B5D427D895F6A6693924647785E5F815888518C7C8E548D86855655848E56535470714552
-FE=004156444329402F526C6B636E373C21624065766C744972615F2136351E2158435857273E705E6C4A5D3D234B55665174286B385251232F
-FE=09384D2A3138342A5F6158585E634140223A6D37393B2A633F563A305B323F3A63475B4833321B315A43355A504C416C40364D62322D2C46451724
-FC=45869B84836C7D7583AFACA69C9392628C9D9C6D6C8BAB95939DA088928AA4A87A979A98976A87AD90AD85939262A7979D86A38698976888B3699B908F7085
-FD=22637A7B7C51645E828356787CA3669A677A9E9A8F7374756D8C9485865A94678B756877A06C808156998F88895B5A5B9995906A726A9C637075956C6D7A7B4F67
-FC=35768B8A895C6D8786586E839EA18281606C6973725B7A7D79848D735F6E8F9E7C8CA7838298847075779A817D9E7EA269678B8A5A8299749C8281536A
-FC=26677C6A694F62777649726B88718E5C888D707179786A6262948A88737243746A7E9B846465747870616190894F915A9B8896988F705B5A7473455D
-FE=073A4F3D3C222A4D4C1C4459402F4F5B6B3B6537361F683F3B3E474618385D3C3D65605D4B4A1D42415C303F5B3F5C694138414734453438604842294351233C
+FC=46879C9B9A6D7E759695688F819F929B75B2AFA48D928B9969768EA28389A87FB9799AB4A7819895A2A6A7AD8E90918EAE84836C76B7A57A799493647A
+FE=0C354A3C3B1D494818215F424113495A4E4D1D4A491A665A1B562E403F125C56545C32311A40385138345F572F3E4C1E493A51305D2A4544152C
+FE=0B364B4A491C2D302F1822165B141D4D5B6C5B3F493B5B352250354443133E3B6368543C5E3A3958323422581D204F4E1E3B403D32385C3F62272641402038
+FE=0F3247302F18292330214A583D3D3C0E443A43484455584455335158261D3C4A1B3260224D501F4349365D22213C4A1B34
+FC=0A4B60494831425D5C2D59582A49325474747C4A7C7B7251464A39724E653E825A6A796077566A5742412A4069514F586B687C547D527342773C3B5655354F
+FE=0E3348252C3347461650383F404D2A39676B463F374F55444D3049511F4825331C484847184537223F542823223C4A1C4A4919
+FE=08394E3C3B214B4A1C4A4919185F586068394B491F2936403C3247385659233022623D4D3749481B5C5033573C1F613E6D6E574C2A3B33562B2A444315515021
+FC=5091A6A5A477888381B1B5948FAB9D9C7B869AC28282939BC0908887B9B19BB8B1B09C8F95A08FBD9E87866FB89AA87AA7A6778383A1A0729E9D6F
+FD=45869D9E9F7487A3A4788F907BA9A3969CBB8BAA829096A2A5A67A9A9496CAB3B3A0A174B39FC58EB79295A6ACA68A8CBDADB093C09CA6A77AC4C8C4BA82839FA074A1A277
+FD=5495AC8B948D9AC4B2B388ACC8C3D099C5CFAEAF83C1CFCCA4D4CDA8CCA59AC2A3CFABA9C8A493D6C3A0CDD6A8B9B8ADAE82999A85
+FC=4E8FA49695778A89728790B36E9B85B794A3B5A3A274978DA0707D95B7B7A39097A3A275A3A27298B7AA849B989A9FB19D96A3977EBEBEAA88AA7F7E98A67881
+FC=43849998976A7B747D7C659A9C8F8E60B19182816A95946781AF9C6FA8837978A6B190AB84B083B28C8163AE6181BAA57A88AA8A80969565877B798E8D6E78
+FC=62A3B8A1A0899A93A093A89AA9C89B8CCFD7B8B78988C2A2D192999881C88ABAC9D1CFB2CFA7A6C69BC990C9B7C79AD1AA95ADA1CEAFC19695AFAE808B
+FE=0F324739381A314241143D595A525D263A1F512F54655B633861504E101C1C4834443163515F3D5030163E484A35671B5E2B45441622
+FD=296A8171725A6487885C94A5AA9FA1A9A181825771A672767A6BA6849D848F6D7D919684855A82988774756078A37F739A929078A57B737D9A9B72738F815564
+FD=61A2B998A1ABAABEBF94B2C5C698D0C9BB8DAABDBE9192B3D5C1C1CDD2BCC8BBDBBA8FB7AD96DBD9BEDDB7C7C89AC3B5BDA8C7ACC0C194B6E5D5C3C6C78CA3
+FE=033E533C3B24352D37361F55495E27594253756F6244434238552A29535E673E3D26515E525121394B4A1D5E5249572733326E6861393F373E656344563A395352243A
+FD=3B7C9383846C83768D978E9FA072807F7C7D68898E8C99A48C79B49EA193749F85B19788838A8EB39C9ABD90B67F71AC76919885999A6E87
+FE=0041563F3E2738303D425E4D4C693754684B4C5453453D3D6F65634F4E1E272B545554273C3B243B3C4B4F473838766F356831725F6D6F473732314B4A2B43
+FD=10516847506D6E41707144716D8C5F81808355815556418C6563687374486A825A5C7A55565A8869865C6D8B7181815B545F67566959847B5C5C5D485B68693D58
 DELAY=3000
 # dot
 SC=10:10:FF_Flasher DV_FLCN,FL_TT,1,300,100,Random|FF_DOF E218,-1
 # Power pellet
 SC=50:60:FF_Flasher DV_FLIL,FL_TT,1,450,100,Orange|FF_Flasher DV_FLIR,FL_TT,1,450,100,Orange|FF_DOF E225,-1|FF_PC,U,E,arcade/stream/mameoutput/pacman_powerpellet?l=1&notext&nomini&nostrip|FF_DMD,U,display/picture?path=mameoutput/pacman_powerpellet&fixed=false|FF_PC,U,D,ledstrip/batch?zones=left_strip~pulse~255~245~130~250~1~false@right_strip~pulse~255~245~130~250~1~false@left_speaker_ring~pulse~255~245~130~250~1~false@right_speaker_ring~pulse~255~245~130~250~1~false
 # 1 Ghost
-SC=200:210:FF_Flasher DV_FLOL,FL_FL,4,300,100,Blue|FF_Flasher DV_FLOR,FL_FL,4,300,100,Blue|FF_DOF E461,1000|FF_PC,U,E,arcade/stream/mameoutput/pacman_ghost200?l=1&notext&nomini&nostrip|FF_DMD,U,display/picture?path=mameoutput/pacman_ghost200&fixed=false|FF_PC,U,D,ledstrip/batch?zones=left_strip~pulse~0~0~255~250~1~false@right_strip~pulse~0~0~255~250~1~false@left_speaker_ring~pulse~0~0~255~250~1~false@right_speaker_ring~pulse~0~0~255~250~1~false
+SC=200:210:FF_Flasher DV_FLOL,FL_FL,4,300,100,Blue|FF_Flasher DV_FLOR,FL_FL,4,300,100,Blue|FF_DOF E461,1000|FF_PC,U,E,animation/overlay/mameoutput/pacman_ghost200?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_ghost200&fixed=false|FF_PC,U,D,ledstrip/batch?zones=left_strip~pulse~0~0~255~250~1~false@right_strip~pulse~0~0~255~250~1~false@left_speaker_ring~pulse~0~0~255~250~1~false@right_speaker_ring~pulse~0~0~255~250~1~false
 # 2 Ghosts
-SC=400:410:FF_Flasher DV_FLOL,FL_FL,8,300,100,Cyan|FF_Flasher DV_FLOR,FL_FL,8,300,100,Cyan|FF_DOF E455,1000|FF_DOF E457,1000|FF_PC,U,E,arcade/stream/mameoutput/pacman_ghost400?l=1&notext&nomini&nostrip|FF_DMD,U,display/picture?path=mameoutput/pacman_ghost400&fixed=false|FF_PC,U,D,ledstrip/batch?zones=left_strip~pulse~0~0~255~250~1~false@right_strip~pulse~0~0~255~250~1~false@left_speaker_ring~pulse~0~0~255~250~1~false@right_speaker_ring~pulse~0~0~255~250~1~false
+SC=400:410:FF_Flasher DV_FLOL,FL_FL,8,300,100,Cyan|FF_Flasher DV_FLOR,FL_FL,8,300,100,Cyan|FF_DOF E455,1000|FF_DOF E457,1000|FF_PC,U,E,animation/overlay/mameoutput/pacman_ghost400?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_ghost400&fixed=false|FF_PC,U,D,ledstrip/batch?zones=left_strip~pulse~0~0~255~250~1~false@right_strip~pulse~0~0~255~250~1~false@left_speaker_ring~pulse~0~0~255~250~1~false@right_speaker_ring~pulse~0~0~255~250~1~false
 # 3 Ghosts
-SC=800:810:FF_Flasher DV_FLCN,FL_FL,12,350,100,Cyan|FF_Flasher DV_FLOL,FL_FL,12,350,100,Cyan|FF_Flasher DV_FLOR,FL_FL,12,350,100,Cyan|FF_DOF E464,1200|FF_DOF E466,1200|FF_DOF E468,1200|FF_PC,U,E,arcade/stream/mameoutput/pacman_ghost800?l=1&notext&nomini&nostrip|FF_DMD,U,display/picture?path=mameoutput/pacman_ghost800&fixed=false|FF_PC,U,D,ledstrip/batch?zones=left_strip~pulse~0~0~255~250~1~false@right_strip~pulse~0~0~255~250~1~false@left_speaker_ring~pulse~0~0~255~250~1~false@right_speaker_ring~pulse~0~0~255~250~1~false
+SC=800:810:FF_Flasher DV_FLCN,FL_FL,12,350,100,Cyan|FF_Flasher DV_FLOL,FL_FL,12,350,100,Cyan|FF_Flasher DV_FLOR,FL_FL,12,350,100,Cyan|FF_DOF E464,1200|FF_DOF E466,1200|FF_DOF E468,1200|FF_PC,U,E,animation/overlay/mameoutput/pacman_ghost800?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_ghost800&fixed=false|FF_PC,U,D,ledstrip/batch?zones=left_strip~pulse~0~0~255~250~1~false@right_strip~pulse~0~0~255~250~1~false@left_speaker_ring~pulse~0~0~255~250~1~false@right_speaker_ring~pulse~0~0~255~250~1~false
 # 4 Ghosts
-SC=1600:1610:FF_Flasher DV_FLOL,FL_FL,6,350,100,Random|FF_Flasher DV_FLIL,FL_FL,6,350,100,Random|FF_Flasher DV_FLCN,FL_FL,6,350,100,Random|FF_Flasher DV_FLIR,FL_FL,6,350,100,Random|FF_Flasher DV_FLOR,FL_FL,6,350,100,Random|FF_DOF E770,2500|FF_PC,U,E,animation/overlay/mameoutput/pacman_ghost1600|FF_DMD,U,display/picture?path=mameoutput/pacman_ghost1600&fixed=false|FF_PC,U,D,ledstrip/batch?zones=left_strip~pulse~0~0~255~250~1~false@right_strip~pulse~0~0~255~250~1~false@left_speaker_ring~pulse~0~0~255~250~1~false@right_speaker_ring~pulse~0~0~255~250~1~false
+SC=1600:1610:FF_Flasher DV_FLOL,FL_FL,6,350,100,Random|FF_Flasher DV_FLIL,FL_FL,6,350,100,Random|FF_Flasher DV_FLCN,FL_FL,6,350,100,Random|FF_Flasher DV_FLIR,FL_FL,6,350,100,Random|FF_Flasher DV_FLOR,FL_FL,6,350,100,Random|FF_DOF E770,2500|FF_PC,U,E,animation/overlay/mameoutput/pacman_ghost1600?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_ghost1600&fixed=false|FF_PC,U,D,ledstrip/batch?zones=left_strip~pulse~0~0~255~250~1~false@right_strip~pulse~0~0~255~250~1~false@left_speaker_ring~pulse~0~0~255~250~1~false@right_speaker_ring~pulse~0~0~255~250~1~false
 # Cherry
-SC=100:100:FF_Colour Red,RGB_TT,1500|FF_Flasher DV_FLIL,FL_TT,1,450,100,Red|FF_Flasher DV_FLIR,FL_TT,1,450,100,Red|FF_DOF E611,1000|FF_DOF E613,1000|FF_PC,U,E,animation/overlay/mameoutput/pacman_cherry|FF_DMD,U,display/picture?path=mameoutput/pacman_cherry&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~255~0~0~220~1~false@left_strip~pulse~255~0~0~250~1~false@right_strip~pulse~255~0~0~250~1~false@left_speaker_ring~pulse~255~0~0~250~1~false@right_speaker_ring~pulse~255~0~0~250~1~false
+SC=100:100:FF_Colour Red,RGB_TT,1500|FF_Flasher DV_FLIL,FL_TT,1,450,100,Red|FF_Flasher DV_FLIR,FL_TT,1,450,100,Red|FF_DOF E611,1000|FF_DOF E613,1000|FF_PC,U,E,animation/overlay/mameoutput/pacman_cherry?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_cherry&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~255~0~0~220~1~false@left_strip~pulse~255~0~0~250~1~false@right_strip~pulse~255~0~0~250~1~false@left_speaker_ring~pulse~255~0~0~250~1~false@right_speaker_ring~pulse~255~0~0~250~1~false
 # Strawberry
-SC=300:300:FF_Colour Orange_Red,RGB_TT,1500|FF_Flasher DV_FLCN,FL_TT,1,500,100,Orange_Red|FF_Flasher DV_FLIL,FL_TT,1,500,100,Orange_Red|FF_Flasher DV_FLIR,FL_TT,1,500,100,Orange_Red|FF_DOF E640,1000|FF_DOF E642,1000|FF_DOF E644,1000|FF_PC,U,E,animation/overlay/mameoutput/pacman_strawberry|FF_DMD,U,display/picture?path=mameoutput/pacman_straberry&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~255~0~0~220~1~false@left_strip~pulse~255~0~0~250~1~false@right_strip~pulse~255~0~0~250~1~false@left_speaker_ring~pulse~255~0~0~250~1~false@right_speaker_ring~pulse~255~0~0~250~1~false
+SC=300:300:FF_Colour Orange_Red,RGB_TT,1500|FF_Flasher DV_FLCN,FL_TT,1,500,100,Orange_Red|FF_Flasher DV_FLIL,FL_TT,1,500,100,Orange_Red|FF_Flasher DV_FLIR,FL_TT,1,500,100,Orange_Red|FF_DOF E640,1000|FF_DOF E642,1000|FF_DOF E644,1000|FF_PC,U,E,animation/overlay/mameoutput/pacman_strawberry?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_straberry&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~255~0~0~220~1~false@left_strip~pulse~255~0~0~250~1~false@right_strip~pulse~255~0~0~250~1~false@left_speaker_ring~pulse~255~0~0~250~1~false@right_speaker_ring~pulse~255~0~0~250~1~false
 # Orange
-SC=500:500:FF_Colour Orange,RGB_TT,1500|FF_Flasher DV_FLCN,FL_FL,4,500,100,Orange|FF_Flasher DV_FLIL,FL_FL,4,500,100,Orange|FF_Flasher DV_FLIR,FL_FL,4,500,100,Orange|FF_DOF E640,1000|FF_DOF E641,1000|FF_DOF E642,1000|FF_DOF E643,1000|FF_DOF E644,1000|FF_PC,U,E,animation/overlay/mameoutput/pacman_orange|FF_DMD,U,display/picture?path=mameoutput/pacman_orange&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~255~165~0~220~1~false@left_strip~pulse~255~165~0~250~1~false@right_strip~pulse~255~165~0~250~1~false@left_speaker_ring~pulse~255~165~0~250~1~false@right_speaker_ring~pulse~255~165~0~250~1~false
+SC=500:500:FF_Colour Orange,RGB_TT,1500|FF_Flasher DV_FLCN,FL_FL,4,500,100,Orange|FF_Flasher DV_FLIL,FL_FL,4,500,100,Orange|FF_Flasher DV_FLIR,FL_FL,4,500,100,Orange|FF_DOF E640,1000|FF_DOF E641,1000|FF_DOF E642,1000|FF_DOF E643,1000|FF_DOF E644,1000|FF_PC,U,E,animation/overlay/mameoutput/pacman_orange?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_orange&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~255~165~0~220~1~false@left_strip~pulse~255~165~0~250~1~false@right_strip~pulse~255~165~0~250~1~false@left_speaker_ring~pulse~255~165~0~250~1~false@right_speaker_ring~pulse~255~165~0~250~1~false
 # apple
-SC=700:700:FF_Colour Blue,RGB_TT,1500|FF_Flasher DV_FLOL,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLIL,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLCN,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLIR,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLOR,FL_TT,1,1500,100,Blue|FF_DOF E620,1400|FF_DOF E607,1400|FF_DOF E619,1400|FF_PC,U,E,animation/overlay/mameoutput/pacman_apple|FF_DMD,U,display/picture?path=mameoutput/pacman_apple&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~141~182~0~220~1~false@left_strip~pulse~141~182~0~250~1~false@right_strip~pulse~141~182~0~250~1~false@left_speaker_ring~pulse~141~182~0~250~1~false@right_speaker_ring~pulse~141~182~0~250~1~false
+SC=700:700:FF_Colour Blue,RGB_TT,1500|FF_Flasher DV_FLOL,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLIL,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLCN,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLIR,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLOR,FL_TT,1,1500,100,Blue|FF_DOF E620,1400|FF_DOF E607,1400|FF_DOF E619,1400|FF_PC,U,E,animation/overlay/mameoutput/pacman_apple?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_apple&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~141~182~0~220~1~false@left_strip~pulse~141~182~0~250~1~false@right_strip~pulse~141~182~0~250~1~false@left_speaker_ring~pulse~141~182~0~250~1~false@right_speaker_ring~pulse~141~182~0~250~1~false
 # Melon
-SC=1000:1000:FF_Dev DV_MC,-1|FF_Colour Cyan,RGB_TT,1500|FF_Flasher DV_FLOL,FL_TT,1,1500,100,Cyan|FF_Flasher DV_FLIL,FL_FL,6,500,100,Blue|FF_Flasher DV_FLCN,FL_TT,1,1500,100,Cyan|FF_Flasher DV_FLIR,FL_FL,6,500,100,Blue|FF_Flasher DV_FLOR,FL_TT,1,1500,100,Cyan|FF_DOF E570,1400|FF_DOF E576,1400|FF_DOF E587,1400|FF_PC,U,E,animation/overlay/mameoutput/pacman_melon|FF_DMD,U,display/picture?path=mameoutput/pacman_melon&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~208~240~192~220~1~false@left_strip~pulse~208~240~192~250~1~false@right_strip~pulse~208~240~192~250~1~false@left_speaker_ring~pulse~208~240~192~250~1~false@right_speaker_ring~pulse~208~240~192~250~1~false
+SC=1000:1000:FF_Dev DV_MC,-1|FF_Colour Cyan,RGB_TT,1500|FF_Flasher DV_FLOL,FL_TT,1,1500,100,Cyan|FF_Flasher DV_FLIL,FL_FL,6,500,100,Blue|FF_Flasher DV_FLCN,FL_TT,1,1500,100,Cyan|FF_Flasher DV_FLIR,FL_FL,6,500,100,Blue|FF_Flasher DV_FLOR,FL_TT,1,1500,100,Cyan|FF_DOF E570,1400|FF_DOF E576,1400|FF_DOF E587,1400|FF_PC,U,E,animation/overlay/mameoutput/pacman_melon?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_melon&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~208~240~192~220~1~false@left_strip~pulse~208~240~192~250~1~false@right_strip~pulse~208~240~192~250~1~false@left_speaker_ring~pulse~208~240~192~250~1~false@right_speaker_ring~pulse~208~240~192~250~1~false
 # Galaxian
-SC=2000:2000:FF_Dev DV_KN,-1|FF_Colour Blue,RGB_TT,1500|FF_Flasher DV_FLOL,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLIL,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLCN,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLIR,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLOR,FL_TT,1,1500,100,Blue|FF_DOF E620,1400|FF_DOF E624,1400|FF_DOF E622,1400|FF_DOF E606,1400|FF_DOF E608,1400|FF_PC,U,E,animation/overlay/mameoutput/pacman_galaxian|FF_DMD,U,display/picture?path=mameoutput/pacman_galaxian&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~255~0~0~220~1~false@left_strip~pulse~255~0~0~250~1~false@right_strip~pulse~255~0~0~250~1~false@left_speaker_ring~pulse~255~0~0~250~1~false@right_speaker_ring~pulse~255~0~0~250~1~false
+SC=2000:2000:FF_Dev DV_KN,-1|FF_Colour Blue,RGB_TT,1500|FF_Flasher DV_FLOL,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLIL,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLCN,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLIR,FL_TT,1,1500,100,Blue|FF_Flasher DV_FLOR,FL_TT,1,1500,100,Blue|FF_DOF E620,1400|FF_DOF E624,1400|FF_DOF E622,1400|FF_DOF E606,1400|FF_DOF E608,1400|FF_PC,U,E,animation/overlay/mameoutput/pacman_galaxian?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_galaxian&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~255~0~0~220~1~false@left_strip~pulse~255~0~0~250~1~false@right_strip~pulse~255~0~0~250~1~false@left_speaker_ring~pulse~255~0~0~250~1~false@right_speaker_ring~pulse~255~0~0~250~1~false
 # Bell
-SC=3000:3000:FF_Dev DV_KN,-1|FF_Colour Yellow,RGB_TT,1500|FF_Flasher DV_FLOL,FL_FL,6,500,100,Yellow|FF_Flasher DV_FLIL,FL_FL,6,500,100,Yellow|FF_Flasher DV_FLCN,FL_FL,6,500,100,Yellow|FF_Flasher DV_FLIR,FL_FL,6,500,100,Yellow|FF_Flasher DV_FLOR,FL_FL,6,500,100,Yellow|FF_DOF E620,1400|FF_DOF E607,1400|FF_DOF E619,1400|FF_PC,U,E,animation/overlay/mameoutput/pacman_bell|FF_DMD,U,display/picture?path=mameoutput/pacman_bell&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~212~175~55~220~1~false@left_strip~pulse~212~175~55~250~1~false@right_strip~pulse~212~175~55~250~1~false@left_speaker_ring~pulse~212~175~55~250~1~false@right_speaker_ring~pulse~212~175~55~250~1~false
+SC=3000:3000:FF_Dev DV_KN,-1|FF_Colour Yellow,RGB_TT,1500|FF_Flasher DV_FLOL,FL_FL,6,500,100,Yellow|FF_Flasher DV_FLIL,FL_FL,6,500,100,Yellow|FF_Flasher DV_FLCN,FL_FL,6,500,100,Yellow|FF_Flasher DV_FLIR,FL_FL,6,500,100,Yellow|FF_Flasher DV_FLOR,FL_FL,6,500,100,Yellow|FF_DOF E620,1400|FF_DOF E607,1400|FF_DOF E619,1400|FF_PC,U,E,animation/overlay/mameoutput/pacman_bell?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_bell&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~212~175~55~220~1~false@left_strip~pulse~212~175~55~250~1~false@right_strip~pulse~212~175~55~250~1~false@left_speaker_ring~pulse~212~175~55~250~1~false@right_speaker_ring~pulse~212~175~55~250~1~false
 # Key
-SC=5000:5000:FF_Dev DV_KN,-1|FF_Colour White,RGB_TT,1500|FF_Flasher DV_FLOL,FL_FL,6,300,100,Random|FF_Flasher DV_FLIL,FL_FL,6,300,100,Random|FF_Flasher DV_FLCN,FL_FL,6,300,100,Random|FF_Flasher DV_FLIR,FL_FL,6,300,100,Random|FF_Flasher DV_FLOR,FL_FL,6,300,100,Random|FF_DOF E786,2500|FF_PC,U,E,animation/overlay/mameoutput/pacman_key|FF_DMD,U,display/picture?path=mameoutput/pacman_key&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~212~175~55~220~1~false@left_strip~pulse~212~175~55~250~1~false@right_strip~pulse~212~175~55~250~1~false@left_speaker_ring~pulse~212~175~55~250~1~false@right_speaker_ring~pulse~212~175~55~250~1~false
-# Key
+SC=5000:5000:FF_Dev DV_KN,-1|FF_Colour White,RGB_TT,1500|FF_Flasher DV_FLOL,FL_FL,6,300,100,Random|FF_Flasher DV_FLIL,FL_FL,6,300,100,Random|FF_Flasher DV_FLCN,FL_FL,6,300,100,Random|FF_Flasher DV_FLIR,FL_FL,6,300,100,Random|FF_Flasher DV_FLOR,FL_FL,6,300,100,Random|FF_DOF E786,2500|FF_PC,U,E,animation/overlay/mameoutput/pacman_key?return&nogif|FF_DMD,U,display/picture?path=mameoutput/pacman_key&fixed=false|FF_PC,U,D,ledstrip/batch?zones=center_matrix~matrix_square_pulse~212~175~55~220~1~false@left_strip~pulse~212~175~55~250~1~false@right_strip~pulse~212~175~55~250~1~false@left_speaker_ring~pulse~212~175~55~250~1~false@right_speaker_ring~pulse~212~175~55~250~1~false
 SD=5000:FF_PC,U,E,arcade/stream/mame/!ROM!?nogif&nomini&nostrip&event=InGame|FF_DMD,U,display/picture?path=mame/!ROM!&fixed=false
 RE=1:1:255:FF_PC,S,C,!PREFIX_R!%20!ROUND!|FF_DMD,U,display/text?text=!PREFIX_R!%20!ROUND!&size=L&font=whiterabbit&color=00BFFF&bordersize=0&cleanbg=true|FF_PC,U,A,/stats?label=!PREFIX_R!&value=!ROUND!&separator=solid
 SD=100:FF_PC,U,M,ministats?label=!PREFIX_R!&value=!ROUND!&livesLabel=!PREFIX_L!&livesValue=!LIVES!&item1Label=!PREFIX_A1!&item1Value=!VALUE_A1!
 DC=-2:1:FF_PC,U,M,ministats?label=!PREFIX_C!&value=!CREDITS!
-AV2=17:EQ:FF_PC,U,E,arcade/stream/mameoutput/pacman_blueghost?l=2&notext&nomini&nostrip|FF_PC,U,D,ledstrip/zone/center_matrix/effect/matrix_!PULSE_RES!_pacman_blueghost&loops=1
-AV2=25:EQ:FF_PC,U,E,arcade/stream/mameoutput/pacman_eyes?l=2&notext&nomini&nostrip|FF_PC,U,D,ledstrip/zone/center_matrix/effect/matrix_!PULSE_RES!_pacman_eyes&loops=1
-AV3=25:EQ:FF_PC,U,E,arcade/stream/mameoutput/pacman_eyes?l=2&notext&nomini&nostrip|FF_PC,U,D,ledstrip/zone/center_matrix/effect/matrix_!PULSE_RES!_pacman_eyes&loops=1
-AV4=25:EQ:FF_PC,U,E,arcade/stream/mameoutput/pacman_eyes?l=2&notext&nomini&nostrip|FF_PC,U,D,ledstrip/zone/center_matrix/effect/matrix_!PULSE_RES!_pacman_eyes&loops=1
-AV5=25:EQ:FF_PC,U,E,arcade/stream/mameoutput/pacman_eyes?l=3&notext&nomini&nostrip|FF_PC,U,D,ledstrip/zone/center_matrix/effect/matrix_!PULSE_RES!_pacman_eyes&loops=1
+AV2=17:EQ:FF_PC,U,L,lights/event?color=blue&ms=10000|FF_PC,U,E,arcade/stream/mameoutput/pacman_blueghost?l=2&notext&nomini&nostrip|FF_PC,U,D,ledstrip/zone/center_matrix/effect/matrix_!PULSE_RES!_pacman_blueghost&loops=1
+AV2=1:EQ:FF_PC,U,L,lights/event?back
+AV2=25:EQ:FF_PC,U,E,animation/overlay/mameoutput/pacman_eyes?return&nogif|FF_PC,U,D,ledstrip/zone/center_matrix/effect/matrix_!PULSE_RES!_pacman_eyes&loops=1
+AV3=25:EQ:FF_PC,U,E,animation/overlay/mameoutput/pacman_eyes?return&nogif|FF_PC,U,D,ledstrip/zone/center_matrix/effect/matrix_!PULSE_RES!_pacman_eyes&loops=1
+AV4=25:EQ:FF_PC,U,E,animation/overlay/mameoutput/pacman_eyes?return&nogif|FF_PC,U,D,ledstrip/zone/center_matrix/effect/matrix_!PULSE_RES!_pacman_eyes&loops=1
+AV5=25:EQ:FF_PC,U,E,animation/overlay/mameoutput/pacman_eyes?return&nogif|FF_PC,U,D,ledstrip/zone/center_matrix/effect/matrix_!PULSE_RES!_pacman_eyes&loops=1
